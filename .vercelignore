@@ -1,0 +1,14 @@
+# Ignore everything except the frontend folder
+backend/
+temp/
+*.onnx
+*.bin
+*.pt
+*.safetensors
+__pycache__/
+*.pyc
+*.pyo
+.env
+render.yaml
+requirements.txt
+README.md

@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: nomic-search-backend
+    runtime: python
+    buildCommand: pip install -r requirements.txt && python backend/download_models.py
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+    rootDir: .
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11"
+    healthCheckPath: /health
+    disk:
+      name: models-cache
+      mountPath: /opt/render/project/src/models
+      sizeGB: 5

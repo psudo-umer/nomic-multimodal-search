@@ -1,0 +1,13 @@
+.vercel
+
+# Models — downloaded at build time on Render, too large for git
+models/
+
+# Temp uploaded files
+temp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
